@@ -6,6 +6,6 @@ Open http://localhost:5173. This runs the current sales-app storefront and its a
 
 Restart the server after changing application source. Runtime files and local customer data are excluded from Git.
 
-With the preview running, use `npm run test:ui` in a second terminal to check stadium controls and the catalogue-to-checkout flow. Tests use the sample catalogue and do not create customer accounts or payments. The standalone stadium rendering is saved to `.runtime/stadium-render.png`.
+With the preview running, use `npm run test:ui` in a second terminal to check stadium controls and the catalogue-to-checkout flow. Set `APP_URL` to match the preview if you start it with a custom `PORT`. Tests use the sample catalogue and do not create customer accounts or payments. The standalone stadium rendering is saved to `.runtime/stadium-render.png`.
 
 The stadium is an illustrative stand picker with rotation, zoom, top view, keyboard selection and synchronized pricing. Exact venue geometry and individual seats are not represented. Full browser visual and mobile verification remain outstanding.
